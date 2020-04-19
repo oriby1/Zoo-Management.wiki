@@ -1,3 +1,3 @@
-leg
-sound
-Countries of origin
+leg /n
+sound /n
+Countries of origin @Country
